@@ -10,6 +10,8 @@ GitHub: https://github.com/NamithRN
 
 ## Overview
 
+> **Repository status:** This repository currently contains only this README; application source code and a downloadable installer are not included. The development and installation instructions below describe the intended application and cannot be followed from this repository as it stands.
+
 **NEXUS Server Manager** is a native Windows desktop application built with Electron, React, TypeScript, Node.js, and SQLite for creating, configuring, launching, monitoring, and managing multiple local Minecraft Java Edition servers directly on your PC.
 
 ### Key Features
